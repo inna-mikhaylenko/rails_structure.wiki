@@ -1,1 +1,1 @@
-Welcome to the rails_structure wiki!
+Инструкции по расположению папок в rails проекте
