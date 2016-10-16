@@ -49,3 +49,20 @@ _Если паршал находиться в подпапке и его нео
 
 ### По итогу:  
 Чтобы начать писать CSS нужно создать новый файлик в папке `app/assets/stylesheets` (Главная папка), назвать его по контексту кода, и добавить `require` если файл находиться в подпапке
+
+
+### IMAGES
+
+Есть 2 типа картинок: приватные и публичные (private & public). Private используются для css файлов, а public для html файлов:
+
+    private:
+    Папка проекта -> app/assets/images/
+
+    public:
+    Папка проекта -> public/images либо public/какое-угодно-название-папки
+
+
+Добавлять картинки в rails проекте нужно так:
+
+    В .css, .scss, .css.scss, .sass
+    app/assets/images/admin-loader.gif #=> background-image: asset-url('admin-loader.gif')
