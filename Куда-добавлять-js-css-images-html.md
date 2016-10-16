@@ -66,3 +66,9 @@ _Если паршал находиться в подпапке и его нео
 
     В .css, .scss, .css.scss, .sass
     app/assets/images/admin-loader.gif #=> background-image: asset-url('admin-loader.gif')
+
+    В .html.erb, .html.haml, .html.slim, .slim, .haml (.slim | .html.slim самый четкий)
+    public/images/admin-loader.gif #=> 
+      rails (для всех): = image_tag('admin-loader.gif')
+      slim: img src="#{asset_path('admin-loader.gif')}"
+      haml: %img{ scr: "#{asset_path('admin-loader.gif')}" }
